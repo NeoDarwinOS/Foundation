@@ -11,10 +11,25 @@
 
 #import "NSZone.h"
 
+#if TARGET_OS_MAC
+
 #include <malloc/malloc.h>
 
-NSZone *NSCreateZone(NSUInteger startSize, NSUInteger granule, BOOL canFree)
+/// make this slightly look less ugly...
+#define TO_NSZONE(x) ((NSZone *)x)
+#define TO_MALLOC_ZONE(x) ((malloc_zone_t *)x)
+
+NSZone *
+NSCreateZone(NSUInteger startSize, NSUInteger granule, BOOL canFree)
 {
-    return (NSZone *)malloc_create_zone(startSize, 0);
+    return TO_NSZONE(malloc_create_zone(startSize, 0));
 }
 
+NSZone *
+NSDefaultMallocZone(void) {
+    return TO_NSZONE(malloc_default_zone());
+}
+
+#endif // TARGET_OS_MAC
+
+/// This should be ported to Linux in the future

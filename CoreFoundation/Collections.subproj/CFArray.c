@@ -20,8 +20,9 @@
 
 #define CF_ARRAY_ALWAYS_BRIDGE 0
 
-
-
+#if DEPLOYMENT_RUNTIME_OBJC
+#import <Foundation/NSArray.h>
+#endif
 
 const CFArrayCallBacks kCFTypeArrayCallBacks = {0, __CFTypeCollectionRetain, __CFTypeCollectionRelease, CFCopyDescription, CFEqual};
 static const CFArrayCallBacks __kCFNullArrayCallBacks = {0, NULL, NULL, NULL, NULL};

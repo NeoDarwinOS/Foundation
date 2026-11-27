@@ -435,7 +435,7 @@
 		F0D7BCB52FF4F495002F2E15 /* CFStorage.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = CFStorage.c; sourceTree = "<group>"; };
 		F0D7BCB62FF4F495002F2E15 /* CFDictionary.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.objc; fileEncoding = 4; path = CFDictionary.c; sourceTree = "<group>"; };
 		F0D7BCB72FF4F495002F2E15 /* CFBitVector.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CFBitVector.h; sourceTree = "<group>"; };
-		F0D7BCB82FF4F495002F2E15 /* CFArray.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = CFArray.c; sourceTree = "<group>"; };
+		F0D7BCB82FF4F495002F2E15 /* CFArray.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.objc; fileEncoding = 4; path = CFArray.c; sourceTree = "<group>"; };
 		F0D7BCB92FF4F495002F2E15 /* CFBasicHash.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CFBasicHash.h; sourceTree = "<group>"; };
 		F0D7BCBA2FF4F495002F2E15 /* CFBinaryHeap.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CFBinaryHeap.h; sourceTree = "<group>"; };
 		F0D7BCBB2FF4F495002F2E15 /* CFTree.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = CFTree.c; sourceTree = "<group>"; };
@@ -1380,6 +1380,7 @@
 					"CF_CHARACTERSET_UNICODE_DATA_L=\\\"CharacterSets\\/CFUnicodeData-L.mapping\\\"",
 					"DEPLOYMENT_RUNTIME_OBJC=1",
 					"__APPLE_API_PRIVATE=1",
+					"__APPLE_BLEACH_SDK__=1",
 				);
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
@@ -1476,6 +1477,7 @@
 					"CF_CHARACTERSET_UNICODE_DATA_L=\\\"CharacterSets\\/CFUnicodeData-L.mapping\\\"",
 					"DEPLOYMENT_RUNTIME_OBJC=1",
 					"__APPLE_API_PRIVATE=1",
+					"__APPLE_BLEACH_SDK__=1",
 				);
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;

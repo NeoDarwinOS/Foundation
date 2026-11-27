@@ -15,17 +15,28 @@
 
 typedef struct _NSZone NSZone;
 
-FOUNDATION_EXPORT NSZone *NSCreateZone(NSUInteger startSize, NSUInteger granule, BOOL canFree);
+FOUNDATION_EXPORT
+NSZone *
+NSCreateZone(NSUInteger startSize, NSUInteger granule, BOOL canFree);
 
-FOUNDATION_EXPORT void NSSetZoneName(NSZone *zone, NSString *name);
+FOUNDATION_EXPORT
+void NSSetZoneName(NSZone *zone, NSString *name);
 
-FOUNDATION_EXPORT void *NSZoneMalloc(NSZone *zone, NSUInteger size);
+FOUNDATION_EXPORT
+void *
+NSZoneMalloc(NSZone *zone, NSUInteger size);
 
-FOUNDATION_EXPORT NSZone *NSDefaultMallocZone(void);
+FOUNDATION_EXPORT
+NSZone *
+NSDefaultMallocZone(void);
+
+
 
 /* Other convenience functions provided by Foundation (NSZone) */
-FOUNDATION_EXPORT NSUInteger NSPageSize(void);
+FOUNDATION_EXPORT
+NSUInteger NSPageSize(void);
 
-FOUNDATION_EXPORT NSUInteger NSLogPageSize(void);
+FOUNDATION_EXPORT
+NSUInteger NSLogPageSize(void);
 
 #endif /* ! __FOUNDATION_NSZONE__ */
